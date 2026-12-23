@@ -1,0 +1,885 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>libvio追剧网站线观看_免费高清追剧_在线影视资源解析</title>
+<meta name="description" content="libvio追剧网站线观看，提供高清影视剧在线观看与剧集解析，覆盖热播剧、动漫电影、剧集资讯与追剧清单，资源清晰流畅分类齐全。">
+<meta name="keywords" content="libvio,追剧,在线观看,影视剧,高清追剧,剧集解析">
+<meta name="author" content="libvio追剧站">
+<meta property="og:title" content="libvio追剧网站线观看_免费高清追剧_在线影视资源解析">
+<meta property="og:description" content="libvio追剧网站线观看，高清影视资源在线追剧，剧集资讯、榜单与观看指南一站呈现。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com" crossorigin>
+<style>
+:root{
+  --brand:#1f6fd0;
+  --brand-dark:#12447f;
+  --brand-light:#e8f1fd;
+  --accent:#e8590c;
+  --ink:#16202c;
+  --ink-2:#3d4a5a;
+  --muted:#6b7a8d;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(18,68,127,.10);
+  --shadow-lg:0 14px 40px rgba(18,68,127,.16);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:6px;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);}
+h3{font-size:clamp(1.1rem,1.8vw,1.3rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+.wrap{width:min(1180px,92vw);margin:0 auto;}
+.skip{
+  position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6em 1em;z-index:99;
+}
+.skip:focus{left:8px;top:8px;border-radius:8px;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.7rem 0;flex-wrap:wrap;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--brand-dark);}
+.logo:hover{text-decoration:none;color:var(--brand);}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#4a9bf2);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,111,208,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);color:var(--brand-dark);
+  border:1px solid #c5dcf7;border-radius:10px;padding:.45rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .18s,color .18s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#0f3f74 0%,#1f6fd0 55%,#4a9bf2 100%);
+  color:#fff;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2.8rem,6vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% auto;width:60vw;height:60vw;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 65%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);margin-bottom:.55em;letter-spacing:.5px;}
+.hero h1 span{display:inline-block;background:rgba(255,255,255,.16);border-radius:8px;padding:0 .28em;}
+.hero p{color:rgba(255,255,255,.92);font-size:clamp(.98rem,1.5vw,1.1rem);}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;cursor:pointer;border:0;font-size:.98rem;font-weight:600;
+  padding:.72rem 1.4rem;border-radius:999px;transition:transform .18s,box-shadow .18s,background .18s;
+  font-family:inherit;
+}
+.btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.18);}
+.btn-primary:hover{transform:translateY(-2px);text-decoration:none;color:var(--brand-dark);}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff;text-decoration:none;}
+.hero-figure{border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.25);}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;line-height:1.2;}
+.hero-stats div span{font-size:.85rem;color:rgba(255,255,255,.8);}
+
+/* Sections */
+section{padding:clamp(2.2rem,5vw,3.8rem) 0;}
+.sec-head{max-width:760px;margin-bottom:1.8rem;}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--brand);
+  background:var(--brand-light);padding:.2rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.sec-head p{margin-bottom:0;}
+
+/* Cards grid */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+  cursor:pointer;text-align:left;font-family:inherit;padding:0;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#bcd6f5;}
+.card.selected{border-color:var(--brand);box-shadow:0 0 0 3px rgba(31,111,208,.18),var(--shadow-lg);}
+.card-thumb{position:relative;overflow:hidden;}
+.card-thumb img{aspect-ratio:16/9;object-fit:cover;transition:transform .4s;}
+.card:hover .card-thumb img{transform:scale(1.06);}
+.badge{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(18,68,127,.88);color:#fff;
+  font-size:.72rem;padding:.16rem .55rem;border-radius:999px;letter-spacing:.5px;
+}
+.badge.hot{background:var(--accent);}
+.card-body{padding:1rem 1.1rem 1.15rem;flex:1;display:flex;flex-direction:column;gap:.35rem;}
+.card-body h3{margin:0;font-size:1.05rem;color:var(--ink);}
+.card-body p{font-size:.92rem;margin:0;color:var(--muted);}
+.card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.7rem;font-size:.85rem;color:var(--muted);}
+.tag{background:var(--brand-light);color:var(--brand-dark);font-size:.75rem;padding:.1rem .55rem;border-radius:6px;font-weight:600;}
+
+/* Filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.4rem;}
+.search-box{position:relative;flex:1 1 260px;max-width:420px;}
+.search-box input{
+  width:100%;padding:.7rem 1rem .7rem 2.5rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:#9aa8b8;}
+.search-box::before{
+  content:"⌕";position:absolute;left:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:1.15rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-family:inherit;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600;}
+.no-result{
+  display:none;text-align:center;padding:2rem;color:var(--muted);background:#fff;
+  border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* Feature list */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;}
+.feature{
+  background:#fff;border:1px solid var(--line);border-left:5px solid var(--brand);
+  border-radius:12px;padding:1.25rem;box-shadow:var(--shadow);
+}
+.feature h3{font-size:1.05rem;margin-bottom:.4rem;color:var(--brand-dark);}
+.feature p{margin:0;font-size:.93rem;}
+
+/* Two column */
+.two-col{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start;}
+.figure-card{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);background:#fff;}
+.figure-card img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+.figure-card figcaption{padding:.8rem 1rem;font-size:.85rem;color:var(--muted);border-top:1px solid var(--line);}
+
+/* Timeline / steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:step;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.1rem 1.2rem;position:relative;
+  box-shadow:var(--shadow);transition:transform .2s;
+}
+.step:hover{transform:translateY(-4px);}
+.step::before{
+  counter-increment:step;content:counter(step);display:grid;place-items:center;
+  width:34px;height:34px;border-radius:10px;background:var(--brand-light);color:var(--brand-dark);
+  font-weight:800;margin-bottom:.6rem;
+}
+.step h3{font-size:1rem;margin-bottom:.35rem;}
+.step p{font-size:.9rem;margin:0;}
+
+/* Articles */
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;
+  box-shadow:var(--shadow);transition:box-shadow .2s,border-color .2s;
+}
+.article-item:hover{box-shadow:var(--shadow-lg);border-color:#bcd6f5;}
+.article-head{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;margin-bottom:.4rem;}
+.article-head time{font-size:.82rem;color:var(--muted);}
+.article-item h3{font-size:1.1rem;margin:0 0 .35rem;}
+.article-item p{margin:0 0 .8rem;font-size:.94rem;}
+.article-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;}
+.act{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:999px;padding:.32rem .85rem;font-size:.85rem;cursor:pointer;
+  font-family:inherit;transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.act.liked{background:#fdeee7;border-color:#f6b79a;color:#c0450a;font-weight:600;}
+.act.saved{background:var(--brand-light);border-color:#a9cdf5;color:var(--brand-dark);font-weight:600;}
+.comment-box{
+  display:none;margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line);
+  font-size:.92rem;color:var(--ink-2);
+}
+.comment-box.open{display:block;}
+.comment-box .cm{
+  background:var(--bg);border-radius:10px;padding:.7rem .9rem;margin-bottom:.5rem;
+}
+.comment-box .cm strong{color:var(--brand-dark);}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-family:inherit;
+}
+.faq-q::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.1rem;flex:0 0 auto;transition:transform .2s;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;font-size:.94rem;color:var(--ink-2);}
+.faq-item.open .faq-a{display:block;}
+
+/* Stats band */
+.band{
+  background:linear-gradient(120deg,#0f3f74,#1f6fd0);color:#fff;border-radius:18px;
+  padding:clamp(1.6rem,4vw,2.6rem);display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1.4rem;text-align:center;
+}
+.band strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);}
+.band span{font-size:.86rem;color:rgba(255,255,255,.82);}
+
+/* CTA */
+.cta{
+  background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-lg);
+  padding:clamp(1.6rem,4vw,2.6rem);text-align:center;
+}
+.cta h2{margin-bottom:.4em;}
+.cta-form{display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center;margin-top:1.2rem;}
+.cta-form input{
+  flex:1 1 260px;max-width:340px;padding:.75rem 1.1rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.95rem;font-family:inherit;
+}
+.cta-form button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.75rem 1.6rem;font-size:.95rem;font-weight:600;cursor:pointer;font-family:inherit;}
+.cta-form button:hover{background:var(--brand-dark);}
+
+/* Footer */
+.site-footer{background:#0e2743;color:#c9d8ea;padding:2.6rem 0 1.4rem;margin-top:2rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+.site-footer a{color:#c9d8ea;font-size:.92rem;}
+.site-footer a:hover{color:#fff;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;}
+.site-footer p{color:#9fb4cd;font-size:.9rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8fa6c0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* Floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;cursor:pointer;box-shadow:0 8px 20px rgba(18,68,127,.35);
+  opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;transform:translateY(10px);
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+.to-top:hover{background:var(--brand-dark);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:80;
+  background:rgba(14,39,67,.95);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;visibility:hidden;transition:all .28s;box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* Modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,25,44,.55);z-index:90;display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.open{display:grid;}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;padding:1.5rem;box-shadow:var(--shadow-lg);
+  max-height:80vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal-close{
+  float:right;border:0;background:var(--bg);color:var(--ink-2);width:34px;height:34px;border-radius:50%;
+  cursor:pointer;font-size:1rem;
+}
+.modal-close:hover{background:#e8eef6;}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .two-col{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{
+    display:none;width:100%;flex-direction:column;align-items:stretch;gap:.25rem;
+    padding:.6rem 0 .9rem;border-top:1px solid var(--line);margin-top:.6rem;
+  }
+  .nav.open{display:flex;}
+  .nav a{padding:.6rem .7rem;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-stats{gap:1.1rem;}
+  .band{grid-template-columns:1fr 1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="libvio追剧站首页">
+      <span class="logo-mark" aria-hidden="true">LV</span>
+      <span>libvio追剧</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#top" class="active">首页</a>
+      <a href="#repertoire">热播片单</a>
+      <a href="#guide">追剧指南</a>
+      <a href="#news">剧集资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">加入我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>libvio追剧网站线观看：高清剧集，一站追到底</h1>
+        <p>libvio追剧网站线观看聚焦海内外热播剧、经典老片与高分动漫，提供清晰的剧集索引、更新提醒和分类筛选。无论你偏爱悬疑、都市、年代还是科幻，都能在这里找到适合当下心情的那一部，追剧不再东奔西走。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#repertoire">查看热播片单</a>
+          <a class="btn btn-ghost" href="#guide">了解追剧指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8600+</strong><span>收录剧集条目</span></div>
+          <div><strong>120+</strong><span>细分题材标签</span></div>
+          <div><strong>每日</strong><span>更新剧集清单</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=900&q=70" alt="客厅大屏播放连续剧，一家人专注追剧的场景" loading="eager" width="900" height="562">
+      </figure>
+    </div>
+  </section>
+
+  <section id="repertoire">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">REPERTOIRE</span>
+        <h2>libvio追剧热播片单：按题材快速锁定好剧</h2>
+        <p>片单每日整理，覆盖新上线剧集与观众口碑较高的经典作品。点击卡片可加入收藏清单，搜索框支持按剧名、题材或关键词实时过滤，方便你从大量条目中快速定位想看的剧集。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索剧名、题材或关键词，例如：悬疑、都市、动漫" aria-label="搜索剧集">
+        </div>
+        <div class="chips" role="group" aria-label="题材筛选">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="悬疑">悬疑</button>
+          <button class="chip" data-filter="都市">都市</button>
+          <button class="chip" data-filter="年代">年代</button>
+          <button class="chip" data-filter="动漫">动漫</button>
+          <button class="chip" data-filter="科幻">科幻</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <button class="card" type="button" data-cat="悬疑" data-key="雾港迷局 悬疑 推理 港剧">
+          <span class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509347528160-9a9e33742cdb?auto=format&fit=crop&w=600&q=70" alt="雾港迷局剧照，夜色中的港城街道与人物剪影" loading="lazy" width="600" height="338">
+            <span class="badge hot">热播</span>
+          </span>
+          <span class="card-body">
+            <h3>雾港迷局</h3>
+            <p>以港口旧案为线索的推理剧集，节奏紧凑，伏笔回收扎实，适合喜欢逻辑推演的观众。</p>
+            <span class="card-meta"><span class="tag">悬疑</span><span>更新时间 12-02</span></span>
+          </span>
+        </button>
+
+        <button class="card" type="button" data-cat="都市" data-key="半城烟火 都市 情感 现代">
+          <span class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=600&q=70" alt="半城烟火剧照，都市夜景与霓虹灯光下的街角" loading="lazy" width="600" height="338">
+            <span class="badge">新上线</span>
+          </span>
+          <span class="card-body">
+            <h3>半城烟火</h3>
+            <p>聚焦普通家庭生活变迁的都市情感剧，人物群像细腻，讨论职业与亲情之间的平衡。</p>
+            <span class="card-meta"><span class="tag">都市</span><span>更新时间 12-01</span></span>
+          </span>
+        </button>
+
+        <button class="card" type="button" data-cat="年代" data-key="山河旧梦 年代 家族 民国">
+          <span class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=600&q=70" alt="山河旧梦剧照，民国风格的宅院与长廊" loading="lazy" width="600" height="338">
+            <span class="badge">口碑</span>
+          </span>
+          <span class="card-body">
+            <h3>山河旧梦</h3>
+            <p>以家族兴衰为脉络的年代大剧，服化道考究，人物命运与时代背景交织，适合慢慢品。</p>
+            <span class="card-meta"><span class="tag">年代</span><span>更新时间 11-29</span></span>
+          </span>
+        </button>
+
+        <button class="card" type="button" data-cat="动漫" data-key="星海旅人 动漫 冒险 治愈">
+          <span class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af2176?auto=format&fit=crop&w=600&q=70" alt="星海旅人动画剧照，星空与飞船的画面" loading="lazy" width="600" height="338">
+            <span class="badge">动漫</span>
+          </span>
+          <span class="card-body">
+            <h3>星海旅人</h3>
+            <p>少年少女结伴探索未知星域的冒险动画，画风温暖，配乐出色，适合周末一口气补完。</p>
+            <span class="card-meta"><span class="tag">动漫</span><span>更新时间 11-30</span></span>
+          </span>
+        </button>
+
+        <button class="card" type="button" data-cat="科幻" data-key="第七时区 科幻 时间 悬疑">
+          <span class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1484589065579-248aad0d8b13?auto=format&fit=crop&w=600&q=70" alt="第七时区剧照，冷色调未来城市与光影" loading="lazy" width="600" height="338">
+            <span class="badge hot">追更中</span>
+          </span>
+          <span class="card-body">
+            <h3>第七时区</h3>
+            <p>围绕时间循环展开的科幻剧集，设定新颖，每集结尾都留有钩子，讨论热度持续走高。</p>
+            <span class="card-meta"><span class="tag">科幻</span><span>更新时间 12-02</span></span>
+          </span>
+        </button>
+
+        <button class="card" type="button" data-cat="悬疑" data-key="无声证词 悬疑 刑侦 短剧">
+          <span class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="无声证词剧照，警局档案室与昏暗灯光" loading="lazy" width="600" height="338">
+            <span class="badge">短剧</span>
+          </span>
+          <span class="card-body">
+            <h3>无声证词</h3>
+            <p>十二集刑侦短剧，案情推进利落，线索环环相扣，适合通勤路上分集观看。</p>
+            <span class="card-meta"><span class="tag">悬疑</span><span>更新时间 11-28</span></span>
+          </span>
+        </button>
+      </div>
+
+      <p class="no-result" id="noResult">没有找到匹配的剧集，试试更换关键词或切换题材标签。</p>
+    </div>
+  </section>
+
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GUIDE</span>
+        <h2>libvio追剧网站线观看的四个实用习惯</h2>
+        <p>追剧不是把时间填满，而是让每一次观看都有不错的选择。下面这套方法经过大量观众验证，能显著提升追剧效率与观看体验。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>先看题材再看时长</h3>
+          <p>先按题材和更新时间筛选，再确认集数与单集时长。短剧适合碎片时间，长篇适合周末整块投入。</p>
+        </div>
+        <div class="step">
+          <h3>建立个人追剧清单</h3>
+          <p>把感兴趣但暂无时间看的剧集加入收藏，每周固定回看一次清单，避免错过更新与完结节点。</p>
+        </div>
+        <div class="step">
+          <h3>关注口碑与完结状态</h3>
+          <p>优先选择已完结且评分稳定的作品，可降低烂尾风险；连载中的剧集则更适合喜欢讨论与追更的观众。</p>
+        </div>
+        <div class="step">
+          <h3>控制单次观看节奏</h3>
+          <p>设定单次观看上限，配合片头片尾的快进习惯，既保证兴趣连贯，也避免熬夜带来的疲劳感。</p>
+        </div>
+      </div>
+
+      <div class="two-col" style="margin-top:2.4rem;">
+        <div>
+          <h3>如何判断一部剧是否值得追</h3>
+          <p>很多观众在打开一部新剧前都会犹豫：题材看起来不错，但演员阵容和制作班底是否可靠？在 libvio追剧网站线观看的片单里，每一部作品都标注了题材标签、更新时间与简要内容说明，你可以据此在几分钟内完成初步判断。</p>
+          <p>判断标准可以从三个层面展开。第一是叙事结构，看简介是否交代了明确的冲突与主线，避免只看明星阵容。第二是节奏适配，刑侦、悬疑类通常要求线索密集，都市情感类更看重人物关系的耐心铺陈。第三是观看成本，短剧适合通勤或午休，长剧最好安排在完整的时间段，否则容易断断续续失去兴趣。</p>
+          <p>此外，观众口碑往往比宣传物料更有参考价值。可以在看完前两集之后观察评论区讨论的焦点，如果大多数讨论集中在剧情走向与人物动机，说明作品具备可持续的吸引力；如果讨论只停留在个别镜头，则需要谨慎判断。</p>
+          <h3 style="margin-top:1.4rem;">收藏、点赞与评论：让追剧清单更有序</h3>
+          <p>本页片单卡片支持点击收藏，选中状态会以清晰的边框反馈提示；资讯板块提供点赞与评论展开功能，你可以记录当下最想看的条目，也可以查看其他观众的观点。这些轻量交互不打断阅读节奏，却能让你的追剧过程更有条理。</p>
+        </div>
+        <figure class="figure-card">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="观众在屏幕前记录追剧清单并做笔记的场景" loading="lazy" width="800" height="600">
+          <figcaption>整理追剧清单，是让观看计划变得轻松的第一步。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS</span>
+        <h2>剧集资讯与观看解析</h2>
+        <p>围绕热播剧的播出动态、题材趋势与观众反馈，我们整理了若干短评与解析，帮助你在追剧前更快了解作品气质。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <div class="article-head">
+            <span class="tag">悬疑解析</span>
+            <time datetime="2026-12-03">2026年12月3日</time>
+          </div>
+          <h3>《雾港迷局》收官后复盘：三条暗线如何汇合</h3>
+          <p>剧集在收官阶段集中回收了前期埋设的线索，观众讨论最多的并非案件本身，而是人物动机的层层反转。从开篇的港口异动到中段的证词矛盾，剧本始终遵循“每集一个关键物证”的推进逻辑。对于习惯逐集分析的观众来说，二刷时留意背景道具与人物对话中的时间信息，会发现不少被忽略的细节。这类叙事方式也让 libvio追剧网站线观看的用户更容易通过片单简介判断作品风格。</p>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="128">👍 点赞 <span class="num">128</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act comment-toggle" type="button">💬 评论 (2)</button>
+            <button class="act copy-btn" type="button" data-copy="雾港迷局收官复盘">🔗 复制链接</button>
+          </div>
+          <div class="comment-box">
+            <div class="cm"><strong>追剧小满</strong>：第二集背景里的船期表就是伏笔，回头再看确实对得上。</div>
+            <div class="cm"><strong>夜航船</strong>：节奏控制得很稳，没有为了反转而反转。</div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="article-head">
+            <span class="tag">动漫观察</span>
+            <time datetime="2026-12-01">2026年12月1日</time>
+          </div>
+          <h3>《星海旅人》第二季预热：世界观扩展的三种方向</h3>
+          <p>动画在首季建立了清晰的旅行单元结构，每一集以一颗星球推进一个独立故事。第二季若继续沿用这一形式，重点将落在角色成长的连续性上。制作团队在访谈中提到会增加配乐的层次感，这对强调氛围的冒险题材是明显加分项。喜欢治愈系作品的观众，可以把它排在周末晚间时段观看，情绪体验更完整。</p>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="86">👍 点赞 <span class="num">86</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act comment-toggle" type="button">💬 评论 (1)</button>
+            <button class="act copy-btn" type="button" data-copy="星海旅人第二季预热">🔗 复制链接</button>
+          </div>
+          <div class="comment-box">
+            <div class="cm"><strong>青柚</strong>：首季的配乐太舒服了，第二季一定要保持水准。</div>
+          </div>
+        </article>
+
+        <article class="article-item">
+          <div class="article-head">
+            <span class="tag">题材趋势</span>
+            <time datetime="2026-11-29">2026年11月29日</time>
+          </div>
+          <h3>短剧档期观察：12集结构为何持续受到欢迎</h3>
+          <p>近年来，短篇幅剧集在观众中的接受度明显提升。原因不只是时间成本低，更在于制作节奏紧凑、信息密度高。十二集左右的体量允许编剧把主要冲突集中在三到四个转折点，观众不需要投入过长时间也能获得完整的故事体验。对于需要碎片化追剧的上班族，短剧往往比长篇更容易坚持下去，这也是 libvio追剧网站线观看片单里短剧板块访问更集中的原因。</p>
+          <div class="article-actions">
+            <button class="act like-btn" type="button" data-count="64">👍 点赞 <span class="num">64</span></button>
+            <button class="act save-btn" type="button">☆ 收藏</button>
+            <button class="act comment-toggle" type="button">💬 评论 (3)</button>
+            <button class="act copy-btn" type="button" data-copy="12集短剧档期观察">🔗 复制链接</button>
+          </div>
+          <div class="comment-box">
+            <div class="cm"><strong>南风知我意</strong>：通勤路上正好一集，确实方便。</div>
+            <div class="cm"><strong>阿川</strong>：短剧更考验编剧功力，铺垫不够就会显得仓促。</div>
+            <div class="cm"><strong>小鹿</strong>：希望多出几部悬疑向的短剧。</div>
+          </div>
+        </article>
+      </div>
+
+      <div class="band" style="margin-top:2.4rem;">
+        <div><strong>每日更新</strong><span>片单与剧集条目</span></div>
+        <div><strong>全题材</strong><span>悬疑到动漫一站覆盖</span></div>
+        <div><strong>多端适配</strong><span>手机与桌面流畅浏览</span></div>
+        <div><strong>清晰分类</strong><span>标签筛选快速定位</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">SERVICE</span>
+        <h2>为什么选择 libvio追剧站</h2>
+        <p>从信息组织到浏览体验，我们持续优化细节，让寻找一部好剧这件事变得轻松自然。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <h3>片单结构化整理</h3>
+          <p>每部剧集都配有题材标签、更新时间与内容简述，帮助你在打开之前先建立清晰预期，减少无效点击。</p>
+        </div>
+        <div class="feature">
+          <h3>实时搜索与筛选</h3>
+          <p>搜索框支持剧名与关键词过滤，配合题材标签快速切换，长列表浏览也能在几秒内定位目标。</p>
+        </div>
+        <div class="feature">
+          <h3>收藏与清单管理</h3>
+          <p>点击卡片即可收藏，页面以高亮状态提示已选条目，方便随时回顾自己想看的剧集。</p>
+        </div>
+        <div class="feature">
+          <h3>移动端优先体验</h3>
+          <p>响应式布局适配不同屏幕尺寸，导航可折叠，图片自动缩放，手机浏览器下同样清晰易读。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于使用方式与内容更新，以下是最常被问到的几个问题。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">libvio追剧网站线观看支持哪些类型的内容？</button>
+          <div class="faq-a">覆盖悬疑、都市情感、年代传奇、科幻、动漫等常见题材。片单以电视剧集与动画为主，兼顾短剧与高分经典，通过题材标签即可快速切换查看。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">搜索不到想看的剧集怎么办？</button>
+          <div class="faq-a">建议先尝试更短的关键词，例如只输入剧名中的两个字，或直接点击题材标签进行筛选。若仍无结果，可通过页面底部的投稿入口留言，我们会定期整理观众的需求补充条目。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">收藏的剧集会在哪里查看？</button>
+          <div class="faq-a">在本页面点击卡片后会进入收藏状态，已选中的卡片会显示蓝色边框与轻微高亮。你可以在同一次浏览中快速回顾已选内容，页面刷新后重新选择即可。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些剧集标注“追更中”？</button>
+          <div class="faq-a">“追更中”表示该剧仍在播出阶段，后续会持续更新集数。喜欢和他人讨论剧情的观众可优先选择这类作品；若希望一次看完，可选择标注“口碑”或“短剧”的已完结作品。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" style="background:#fff;border-top:1px solid var(--line);">
+    <div class="wrap">
+      <div class="cta">
+        <h2>把你私藏的好剧推荐给我们</h2>
+        <p>libvio追剧网站线观看的片单在持续扩充中。如果你有想看的剧集或题材方向，可以留下剧名与推荐理由，我们会据此整理并补充条目，让更多观众少走弯路。</p>
+        <form class="cta-form" id="joinForm">
+          <input type="text" id="joinInput" placeholder="输入你推荐的剧名或关键词" aria-label="推荐剧名或关键词" required>
+          <button type="submit">提交推荐</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>关于 libvio追剧站</h3>
+        <p>libvio追剧网站线观看致力于为观众提供结构清晰的剧集索引与观看参考，覆盖热播剧、经典老片与高分动画，用内容整理与标签筛选帮助每位观众更快找到想看的作品。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#repertoire">热播片单</a></li>
+          <li><a href="#guide">追剧指南</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容分类</h3>
+        <ul>
+          <li><a href="#repertoire">悬疑推理</a></li>
+          <li><a href="#repertoire">都市情感</a></li>
+          <li><a href="#repertoire">年代家族</a></li>
+          <li><a href="#repertoire">科幻动画</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 libvio追剧站 · 高清追剧资源整理与剧集解析</span>
+      <span>本页信息整理于 2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">感谢你的推荐</h3>
+    <p id="modalBody">我们已收到你的推荐内容，会在后续整理片单时参考。欢迎继续关注 libvio追剧网站线观看的内容更新。</p>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"libvio追剧网",
+  "alternateName":"libvio追剧网站线观看",
+  "url":"https://libvio.example.com/",
+  "description":"libvio追剧网站线观看，提供高清影视剧在线观看与剧集解析，覆盖热播剧、动漫电影、剧集资讯与追剧清单。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"libvio追剧站"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://libvio.example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 关闭':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  // Toast 提示
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 搜索 + 标签筛选
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput=document.getElementById('searchInput');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var noResult=document.getElementById('noResult');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var key=(card.getAttribute('data-key')+' '+card.textContent).toLowerCase();
+      var okCat=(activeFilter==='all'||cat===activeFilter);
+      var okQ=(!q||key.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  searchInput.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // 卡片收藏状态切换
+  cards.forEach(function(card){
+    card.addEventListener('click',function(){
+      var on=card.classList.toggle('selected');
+      var title=card.querySelector('h3').textContent;
+      showToast(on?('已收藏：'+title):('已取消收藏：'+title));
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var numEl=btn.querySelector('.num');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      numEl.textContent=liked?(base+1):base;
+      showToast(liked?'感谢你的点赞':'已取消点赞');
+    });
+  });
+
+  // 评论展开
+  document.querySelectorAll('.comment-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.closest('.article-item').querySelector('.comment-box');
+      box.classList.toggle('open');
+      btn.textContent=box.classList.contains('open')?'💬 收起评论':'💬 评论 ('+box.querySelectorAll('.cm').length+')';
+    });
+  });
+
+  // 收藏按钮（资讯）
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入追剧清单':'已从追剧清单移除');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.getAttribute('data-copy')||'libvio追剧站';
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制');});
+      }else{
+        showToast('已复制：'+text);
+      }
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 投稿弹窗
+  var mask=document.getElementById('modalMask');
+  var modalClose=document.getElementById('modalClose');
+  var joinForm=document.getElementById('joinForm');
+  var joinInput=document.getElementById('joinInput');
+  function closeModal(){mask.classList.remove('open');}
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=joinInput.value.trim();
+    if(!val){joinInput.focus();return;}
+    document.getElementById('modalBody').textContent='我们已收到你的推荐“'+val+'”，会在后续整理 libvio追剧网站线观看的片单时参考，感谢你的支持。';
+    mask.classList.add('open');
+    joinInput.value='';
+  });
+  modalClose.addEventListener('click',closeModal);
+  mask.addEventListener('click',function(e){if(e.target===mask)closeModal();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
+
+  // 导航高亮
+  var navLinks=Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute('href'));});
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+120;
+    var idx=0;
+    sections.forEach(function(sec,i){
+      if(sec&&sec.offsetTop<=pos) idx=i;
+    });
+    navLinks.forEach(function(a,i){a.classList.toggle('active',i===idx);});
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
